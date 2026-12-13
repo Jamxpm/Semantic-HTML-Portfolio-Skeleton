@@ -59,6 +59,17 @@ main > section {
     height: auto;
 }
 
+.project-showcase {
+    display: grid;
+    gap: 1.5rem;
+}
+
+.project-description {
+    align-self: center;
+    padding: 1rem;
+    border: 1px solid currentColor;
+}
+
 nav {
     display: flex;
     flex-direction: column;
@@ -233,6 +244,11 @@ footer {
 @media (min-width: 1024px) {
     :root {
         --page-margin: 4rem;
+    }
+
+    .project-showcase {
+        grid-template-columns: minmax(0, 2fr) minmax(16rem, 1fr);
+        align-items: start;
     }
 
     nav a {
