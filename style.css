@@ -53,6 +53,12 @@ main > section {
     margin-block: 0 40px;
 }
 
+.figma-preview {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
 nav {
     display: flex;
     flex-direction: column;
