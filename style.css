@@ -124,6 +124,37 @@ nav button:focus-visible {
     color: var(--primary-text);
 }
 
+#projects h1 {
+    font-size: 2.5em;
+    margin-bottom: 0.25em;
+}
+
+.projects-intro {
+    max-width: 65ch;
+}
+
+#projects .project-card {
+    background: var(--primary-bg);
+    border: 1px solid var(--highlight);
+    border-radius: 10px;
+    padding: 20px;
+}
+
+#projects .project-card h2 {
+    margin: 16px 0 8px;
+}
+
+#projects .project-card p {
+    margin-top: 0;
+}
+
+#projects .project-card-coming-soon {
+    min-height: 220px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
 #contact {
     margin-bottom: 40px;
 }
