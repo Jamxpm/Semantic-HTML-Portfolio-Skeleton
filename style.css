@@ -81,6 +81,13 @@ main > section {
     height: auto;
 }
 
+.resume-preview {
+    display: block;
+    width: 100%;
+    min-height: 80vh;
+    border: 0;
+}
+
 nav {
     display: flex;
     flex-direction: column;
