@@ -1,2 +1,4 @@
-# Semantic-HTML-Portfolio-Skeleton
-Semantic HTML Portfolio Skeleton Lab
+# Personal Portfolio Reflection
+Throughout this semester, I have been able to see how much I have learned and grown in my overall understanding of web development. When I first came into this class and began working on the portfolio, my main goals were to just get everything to work properly. As the semester progressed, I began to pay more attention to and be aware of accessibility, my design preferences, and the way I organized my work to output a good overall experience for the users.
+One of the things I enjoyed most about this project was having the freedom to be able to create something that represents who I am, my interests, and the work I have completed throughout my time at Michigan State University and this class. I was also able to find some areas where I still need to improve and become more comfortable with troubleshooting issues on my own.
+As my graduation is quickly approaching, I plan on keeping this portfolio alive and scaling it to truly represent me and my work more than it does now. I want this portfolio to be something I continue working on beyond this class. I hope to use it to showcase my growth, future projects, and professional experiences as I continue exploring different areas of technology.
