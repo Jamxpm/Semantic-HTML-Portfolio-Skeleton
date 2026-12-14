@@ -1,0 +1,21 @@
+# AI Use
+
+Copilot assisted with CSS review and implementation changes to this portfolio:
+
+## CSS review
+
+- Reviewed the existing stylesheet for Grid selector and media query issues.
+- Suggested corrections to improve responsive behavior.
+
+## Portfolio pages and features
+
+- Updated the main page by removing its Projects section, integrating the About Me text I supplied, and setting the site to open in light mode with an updated theme-toggle label.
+- Updated the Projects page navigation and content, including displaying the BTA Figma image, adding a project description panel, and linking to the live BTA Haircuts website.
+- Added the MSU Class Scheduling System project section, placed the two supplied SIS Figma images, and made the images open at full size. Added a description panel and formatted the project details I supplied; removed the Proposed Features list when requested.
+- Added a Resume page, navigation links, an embedded PDF preview, and a fallback link to the resume file.
+
+## Text and assets
+
+- The current About Me, BTA Haircuts, and MSU scheduling project descriptions were supplied by me. Copilot helped place and format this text.
+- The Figma images and resume PDF were supplied project assets. Copilot helped add them to the pages and make them display or open appropriately.
+
