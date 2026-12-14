@@ -70,6 +70,17 @@ main > section {
     border: 1px solid currentColor;
 }
 
+.project-two-gallery {
+    display: grid;
+    gap: 1rem;
+}
+
+.project-two-gallery img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
 nav {
     display: flex;
     flex-direction: column;
